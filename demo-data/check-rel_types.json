@@ -1,0 +1,1 @@
+{"key":"rel_types","name":"Relationship types","status":"fail","total":3,"page":1,"page_size":1000,"pages":1,"rows":[{"rel_type":"FS","count":23,"pct":85.19},{"rel_type":"FF","count":2,"pct":7.41},{"rel_type":"SS","count":2,"pct":7.41}]}
